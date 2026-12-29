@@ -1,0 +1,17 @@
+{
+ "name": "wmb_mcvd",
+ "group": "WM_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the reference",
+ "metric": "5-step pixel MSE (32 x 32 grey, [0, 1])",
+ "value": 0.0363,
+ "chance": 0.0194,
+ "first10_loss": 0.13373,
+ "last10_loss": 0.01988,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 13:04",
+ "notes": "MCVD (Voleti et al. 2022): conditional DDPM (100 steps, linear betas) predicting the next frame from 2 previous frames (concatenated), small U-Net; autoregressive 5-frame roll-out with DDIM 20 steps; 1200 train / 128 test videos of 3 bouncing balls; 5000 max steps; seed 777"
+}
